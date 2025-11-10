@@ -1,7 +1,7 @@
 ### 3. 📖 Storybook 기반 컴포넌트 문서화
 
 
-<img width="1706" height="865" alt="storybook" src="https://github.com/user-attachments/assets/9aced434-7b7e-4111-8c91-d069e5316846" />
+![UniScope - Storybook](https://github.com/user-attachments/assets/9aced434-7b7e-4111-8c91-d069e5316846)
 
 
 모든UI 컴포넌트는 **Storybook**을 통해 문서화되고,  
