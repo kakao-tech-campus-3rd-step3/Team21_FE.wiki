@@ -1,3 +1,6 @@
+
+![Playwright](https://github.com/user-attachments/assets/581b7ffe-b138-4149-b586-206c0fd03e1e
+
 **Playwright**를 활용하여 실제 사용자 플로우를 검증하는 E2E 테스트를 구축했습니다.<br>
 핵심 비즈니스 로직의 안정성과 브라우저 호환성을 보장합니다.
 
