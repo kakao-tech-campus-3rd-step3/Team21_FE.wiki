@@ -1,6 +1,7 @@
 
-![issue-tracker-preview](https://github.com/user-attachments/assets/ee96d1ae-160d-4d85-aa40-ac888b666de0)
+![issue-tracker-preview](https://github.com/user-attachments/assets/cdafd06c-dda3-4ff3-ab24-6ee6296a9e20)
 
+<br>
 
 https://un1scope.notion.site/268078a84c0d8021aa2ddaa7c3edda83 
 
